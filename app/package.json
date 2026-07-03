@@ -1,0 +1,9 @@
+{
+  "name": "aws-infra-cicd-monitoring-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for AWS infrastructure, CI/CD, and monitoring project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
